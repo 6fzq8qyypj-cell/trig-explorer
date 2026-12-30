@@ -14,6 +14,6 @@ Interactive HTML project to explore trigonometric functions on the unit circle. 
 ## How to Use
 1. Clone or download the repository.
 2. Open `index.html` in Google Chrome (or any modern browser).
-3. Use the slider or click preset angles to see changes on the unit circle and graphs.
+3. Drag the point around the circle, use the slider, or click preset angles to see changes on the unit circle and graphs.
 4. Toggle DEG/RAD mode or animation using the top bar buttons.
 
